@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator App</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            width: 350px;
+            margin: auto;
+            border: 1px solid black;
+            padding: 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 10px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        h2 {
+            margin-top: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Calculator</h1>
+
+        <input
+            type="number"
+            id="num1"
+            placeholder="Enter First Number">
+
+        <input
+            type="number"
+            id="num2"
+            placeholder="Enter Second Number">
+
+        <input
+            type="text"
+            id="manyNumbers"
+            placeholder="10,20,30,40">
+
+        <br>
+
+        <button id="addBtn">+</button>
+
+        <button id="subBtn">-</button>
+
+        <button id="mulBtn">*</button>
+
+        <button id="divBtn">/</button>
+
+        <button id="modBtn">%</button>
+
+        <br>
+
+        <button id="addManyBtn">
+            Add Many
+        </button>
+
+        <button id="clearBtn">
+            Clear
+        </button>
+
+        <h2 id="result"></h2>
+
+    </div>
+
+    <script
+        type="module"
+        src="main.js">
+    </script>
+
+</body>
+
+</html>
